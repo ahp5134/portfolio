@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ahyun Park - Portfolio</title>
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>✨</text></svg>">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- 네비게이션 -->
+    <nav id="nav">
+        <div class="nav-container">
+            <a href="#" class="logo" onclick="window.scrollTo({top:0,behavior:'smooth'});return false;" style="text-decoration:none;cursor:pointer;">Ahyun Park</a>
+            <div class="nav-controls">
+                <button class="control-btn" id="langToggle" onclick="toggleLanguage()">
+                    <span id="langText">한</span>
+                </button>
+                <button class="control-btn" onclick="downloadPDF()">Resume</button>
+                <button class="control-btn" onclick="document.getElementById('connect').scrollIntoView({behavior:'smooth'})">Contact</button>
+                <button class="control-btn" id="themeToggle" onclick="toggleTheme()">
+                    <span id="themeIcon">Dark</span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- 히어로 -->
+    <section class="hero">
+        <h1 id="heroName">Ahyun Park</h1>
+        <p class="subtitle" id="heroSubtitle">Integrated Communications Strategist | Brand Messaging & Content Director | Global-Local Marketing</p>
+        <p style="max-width: 860px; margin: 2rem auto; color: var(--text-secondary); font-size: 1.1rem;" id="heroDesc">
+            7+ years designing and executing content strategies that bridge global brands with local audiences.
+        </p>
+        <div class="cta-buttons">
+            <a href="#projects" class="btn-primary" id="ctaProjects">Featured Projects</a>
+            <a href="#experience" class="btn-secondary" id="ctaWork">Work Experience</a>
+            <a href="#skills" class="btn-secondary" id="ctaSkills">Skills</a>
+        </div>
+    </section>
+
+    <!-- 임팩트 지표 -->
+    <section class="impact-section">
+        <div class="impact-grid">
+            <div class="impact-item fade-in">
+                <div class="impact-number">7<span class="impact-unit">yr+</span></div>
+                <div class="impact-label" id="impact1Label">Years in Content Strategy</div>
+            </div>
+            <div class="impact-divider"></div>
+            <div class="impact-item fade-in">
+                <div class="impact-number">4<span class="impact-unit">M+</span></div>
+                <div class="impact-label" id="impact2Label">YouTube Subscribers Managed</div>
+            </div>
+            <div class="impact-divider"></div>
+            <div class="impact-item fade-in">
+                <div class="impact-number">3<span class="impact-unit" id="impact3Unit"> Industries</span></div>
+                <div class="impact-label" id="impact3Label">Media · Tech/Mfg · Food & Lifestyle</div>
+            </div>
+            <div class="impact-divider"></div>
+            <div class="impact-item fade-in">
+                <div class="impact-number">Global</div>
+                <div class="impact-label" id="impact4Label">Norwegian Seafood Council · LG</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 프로젝트 -->
+    <section id="projects">
+        <h2 class="section-title fade-in" id="projTitle">Featured Projects</h2>
+        <div class="projects-grid">
+            <div class="project-card fade-in">
+                <div class="project-icon">🎯</div>
+                <h3 class="project-title" id="proj1Title">Norwegian Seafood Council</h3>
+                <p class="project-subtitle" id="proj1Sub">Integrated Marketing Campaign</p>
+                <p class="project-desc" id="proj1Desc">
+                    Led comprehensive integrated marketing communications program for Norwegian Seafood Council's Korea market entry, encompassing PR, digital content, and influencer partnerships.
+                </p>
+                <div class="project-tags">
+                    <span class="tag">IMC</span>
+                    <span class="tag">PR</span>
+                    <span class="tag">Influencer</span>
+                </div>
+            </div>
+
+            <div class="project-card fade-in">
+                <div class="project-icon">📺</div>
+                <h3 class="project-title" id="proj2Title">YTN YouTube Growth</h3>
+                <p class="project-subtitle" id="proj2Sub">4M+ Subscriber Channel Strategy</p>
+                <p class="project-desc" id="proj2Desc">
+                    Managed strategy and daily operations for YTN's primary YouTube channel (4M+ subscribers). Pioneered social-first news content format reaching younger demographics. Optimized content through performance data analysis.
+                </p>
+                <div class="project-tags">
+                    <span class="tag">YouTube</span>
+                    <span class="tag">4M+</span>
+                    <span class="tag">Content Strategy</span>
+                </div>
+            </div>
+
+            <div class="project-card fade-in">
+                <div class="project-icon">🏢</div>
+                <h3 class="project-title" id="proj3Title">LG Corporate Content</h3>
+                <p class="project-subtitle" id="proj3Sub">Global-Local Brand Bridge</p>
+                <p class="project-desc" id="proj3Desc">
+                    Developed corporate content strategy for LG Energy Solution, LG Display, and DL E&C. Translated complex industrial narratives into accessible content. Ensured global-local brand consistency.
+                </p>
+                <div class="project-tags">
+                    <span class="tag">B2B</span>
+                    <span class="tag">Localization</span>
+                    <span class="tag">Corporate</span>
+                </div>
+            </div>
+
+            <div class="project-card fade-in">
+                <div class="project-icon">⛓️</div>
+                <h3 class="project-title" id="proj4Title">Blockchain Labs</h3>
+                <p class="project-subtitle" id="proj4Sub">Marketing Infrastructure 0→1</p>
+                <p class="project-desc" id="proj4Desc">
+                    Designed and built marketing infrastructure from scratch for a blockchain startup. Planned and managed all channels including social media, website, and content calendar. Supported investor communications.
+                </p>
+                <div class="project-tags">
+                    <span class="tag">Startup</span>
+                    <span class="tag">Blockchain</span>
+                    <span class="tag">0→1</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 경력 -->
+    <section id="experience">
+        <h2 class="section-title fade-in" id="expTitle">Work Experience</h2>
+        <div class="experience-grid">
+
+            <!-- Burson 묶음 -->
+            <div class="exp-group fade-in">
+                <div class="exp-group-label">🏛️ Burson</div>
+                <div class="exp-card">
+                    <div class="exp-header">
+                        <div>
+                            <div class="exp-title" id="job1Title">Senior Manager</div>
+                        </div>
+                        <div class="exp-date" id="job1Date">Nov 2024 - Dec 2025</div>
+                    </div>
+                    <p class="exp-desc" id="job1Client">Client: Norwegian Seafood Council (Korea PR)</p>
+                    <ul class="exp-achievements">
+                        <li id="job1Ach1">Led integrated marketing communications (IMC) programs spanning PR, digital content, and influencer collaborations</li>
+                        <li id="job1Ach2">Developed strategic content calendars aligned with brand objectives and market trends</li>
+                        <li id="job1Ach3">Managed key influencer and media partnerships to amplify brand awareness</li>
+                    </ul>
+                </div>
+                <div class="exp-card">
+                    <div class="exp-header">
+                        <div>
+                            <div class="exp-title" id="job2Title">Senior Manager (Industrial & Advanced Manufacturing)</div>
+                        </div>
+                        <div class="exp-date" id="job2Date">Mar 2023 - Oct 2024</div>
+                    </div>
+                    <p class="exp-desc" id="job2Client">Clients: LG Energy Solution, LG Display, DL E&C</p>
+                    <ul class="exp-achievements">
+                        <li id="job2Ach1">Drove owned content development and localized storytelling aligned with global brand narratives</li>
+                        <li id="job2Ach2">Collaborated with global teams ensuring local-global brand message consistency</li>
+                        <li id="job2Ach3">Managed end-to-end content production from concept to delivery</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="exp-group fade-in">
+                <div class="exp-group-label">⛓️ Blockchain Labs</div>
+                <div class="exp-card">
+                    <div class="exp-header">
+                        <div>
+                            <div class="exp-title" id="job4Title">Marketing Manager</div>
+                        </div>
+                        <div class="exp-date" id="job4Date">Jun 2022 - Feb 2023</div>
+                    </div>
+                    <ul class="exp-achievements">
+                        <li id="job4Ach1">Built marketing infrastructure from ground up for blockchain startup (0→1)</li>
+                        <li id="job4Ach2">Planned and managed all channels: social media, website, content calendar</li>
+                        <li id="job4Ach3">Supported investor relations and product launch communications</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="exp-group fade-in">
+                <div class="exp-group-label">📺 YTN</div>
+                <div class="exp-card">
+                    <div class="exp-header">
+                        <div>
+                            <div class="exp-title" id="job3Title">Digital Content Planner & Social Media Manager</div>
+                        </div>
+                        <div class="exp-date" id="job3Date">Mar 2019 - Mar 2022</div>
+                    </div>
+                    <ul class="exp-achievements">
+                        <li id="job3Ach1">4M+ subscriber YouTube channel strategy & daily operations</li>
+                        <li id="job3Ach2">Launched social-first news content format targeting younger audiences</li>
+                        <li id="job3Ach3">Managed official social media for YTN and Namsan Tower</li>
+                        <li id="job3Ach4">Developed website content strategy and maintained cross-platform brand messaging consistency</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="exp-group fade-in">
+                <div class="exp-group-label">📻 TBS</div>
+                <div class="exp-card">
+                    <div class="exp-header">
+                        <div>
+                            <div class="exp-title" id="job5Title">Social Media Producer | News & Current Affairs</div>
+                        </div>
+                        <div class="exp-date" id="job5Date">Feb 2017 - Jan 2019</div>
+                    </div>
+                    <ul class="exp-achievements">
+                        <li id="job5Ach1">Created and published social media content covering news and social issues</li>
+                        <li id="job5Ach2">Developed story concepts optimized for social platforms</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 보유 스킬 -->
+    <section id="skills">
+        <h2 class="section-title fade-in" id="skillsTitle">Skills</h2>
+
+        <!-- Generalist 배너 -->
+        <div class="generalist-banner fade-in">
+            <div class="generalist-badge">
+                <div class="generalist-badge-title">Generalist</div>
+                <div class="generalist-badge-sub">Strategic × Creative × Analytical</div>
+            </div>
+            <div class="generalist-divider"></div>
+            <div class="generalist-right">
+                <div class="generalist-pills">
+                    <span class="g-pill" data-en="Content Strategy" data-ko="콘텐츠 전략">Content Strategy</span>
+                    <span class="g-pill" data-en="PR" data-ko="PR">PR</span>
+                    <span class="g-pill" data-en="Social Media" data-ko="소셜 미디어">Social Media</span>
+                    <span class="g-pill" data-en="Brand Storytelling" data-ko="브랜드 스토리텔링">Brand Storytelling</span>
+                    <span class="g-pill" data-en="Influencer Marketing" data-ko="인플루언서 마케팅">Influencer Marketing</span>
+                    <span class="g-pill" data-en="Analytics" data-ko="데이터 분석">Analytics</span>
+                </div>
+                <div class="generalist-quote" id="generalistQuote">
+                    "Breadth before depth — diverse experiences become strategy when connected."
+                </div>
+            </div>
+        </div>
+
+        <!-- 스킬 검색 -->
+        <div class="skill-search-wrap fade-in">
+            <div class="skill-search-box">
+                <span class="skill-search-icon">🔍</span>
+                <input type="text" id="skillSearchInput" class="skill-search-input" placeholder="Type a skill you're looking for..." oninput="highlightSkill(this.value)">
+                <button class="skill-search-clear" onclick="clearSkillSearch()" id="skillSearchClear">✕</button>
+            </div>
+        </div>
+
+        <!-- 스킬 카테고리 -->
+        <div class="skill-categories fade-in">
+            <div class="skill-cat-block">
+                <div class="skill-cat-header">
+                    <span class="skill-cat-dot"></span>
+                    <span class="skill-cat-name">Marketing & Strategy</span>
+                </div>
+                <div class="skill-pool">
+                    <span class="skill-pill core" data-skill="integrated marketing" data-en="Integrated Marketing" data-ko="통합 마케팅">Integrated Marketing</span>
+                    <span class="skill-pill core" data-skill="content strategy" data-en="Content Strategy" data-ko="콘텐츠 전략">Content Strategy</span>
+                    <span class="skill-pill core" data-skill="brand storytelling" data-en="Brand Storytelling" data-ko="브랜드 스토리텔링">Brand Storytelling</span>
+                    <span class="skill-pill core" data-skill="campaign planning" data-en="Campaign Planning" data-ko="캠페인 기획">Campaign Planning</span>
+                    <span class="skill-pill" data-skill="market research" data-en="Market Research" data-ko="시장 조사">Market Research</span>
+                    <span class="skill-pill" data-skill="imc" data-en="IMC" data-ko="IMC">IMC</span>
+                </div>
+            </div>
+
+            <div class="skill-cat-block">
+                <div class="skill-cat-header">
+                    <span class="skill-cat-dot"></span>
+                    <span class="skill-cat-name">Social & Digital</span>
+                </div>
+                <div class="skill-pool">
+                    <span class="skill-pill core" data-skill="youtube strategy" data-en="YouTube Strategy" data-ko="유튜브 전략">YouTube Strategy</span>
+                    <span class="skill-pill core" data-skill="social media management" data-en="Social Media Management" data-ko="소셜 미디어 운영">Social Media Management</span>
+                    <span class="skill-pill core" data-skill="influencer marketing" data-en="Influencer Marketing" data-ko="인플루언서 마케팅">Influencer Marketing</span>
+                    <span class="skill-pill" data-skill="seo sem" data-en="SEO / SEM" data-ko="SEO / SEM">SEO / SEM</span>
+                    <span class="skill-pill" data-skill="analytics" data-en="Analytics" data-ko="데이터 분석">Analytics</span>
+                    <span class="skill-pill" data-skill="content calendar" data-en="Content Calendar" data-ko="콘텐츠 캘린더">Content Calendar</span>
+                </div>
+            </div>
+
+            <div class="skill-cat-block">
+                <div class="skill-cat-header">
+                    <span class="skill-cat-dot"></span>
+                    <span class="skill-cat-name">PR & Communication</span>
+                </div>
+                <div class="skill-pool">
+                    <span class="skill-pill core" data-skill="pr management public relations" data-en="PR Management" data-ko="PR 관리">PR Management</span>
+                    <span class="skill-pill core" data-skill="media relations" data-en="Media Relations" data-ko="미디어 관계">Media Relations</span>
+                    <span class="skill-pill core" data-skill="global local bridging localization" data-en="Global-Local Bridging" data-ko="글로벌-로컬 브릿징">Global-Local Bridging</span>
+                    <span class="skill-pill" data-skill="b2b content" data-en="B2B Content" data-ko="B2B 콘텐츠">B2B Content</span>
+                    <span class="skill-pill" data-skill="speechwriting" data-en="Speechwriting" data-ko="연설문 작성">Speechwriting</span>
+                    <span class="skill-pill" data-skill="investor relations" data-en="Investor Relations" data-ko="투자자 관계">Investor Relations</span>
+                </div>
+            </div>
+
+            <div class="skill-cat-block">
+                <div class="skill-cat-header">
+                    <span class="skill-cat-dot"></span>
+                    <span class="skill-cat-name">Tools & Languages</span>
+                </div>
+                <div class="skill-pool">
+                    <span class="skill-pill core" data-skill="korean" data-en="Korean (Native)" data-ko="한국어 (모국어)">Korean (Native)</span>
+                    <span class="skill-pill core" data-skill="english" data-en="English (Fluent)" data-ko="영어 (유창)">English (Fluent)</span>
+                    <span class="skill-pill" data-skill="notion" data-en="Notion" data-ko="Notion">Notion</span>
+                    <span class="skill-pill" data-skill="canva figma design" data-en="Canva / Figma" data-ko="Canva / Figma">Canva / Figma</span>
+                    <span class="skill-pill" data-skill="google analytics" data-en="Google Analytics" data-ko="Google Analytics">Google Analytics</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 연락처 -->
+    <section id="connect">
+        <div class="contact-section fade-in">
+            <h2 class="section-title" id="contactTitle">Let's Connect</h2>
+            <p style="color: var(--text-secondary); margin-bottom: 2rem; font-size: 1.1rem;" id="contactDesc">
+                Open to new opportunities and collaborations.
+            </p>
+            <div class="contact-links">
+                <a href="https://www.linkedin.com/in/ahyun-park/" class="contact-link" target="_blank">
+                    <span>💼</span>
+                    <span>LinkedIn</span>
+                </a>
+                <a href="mailto:ahp5134@gmail.com" class="contact-link">
+                    <span>📧</span>
+                    <span>Email</span>
+                </a>
+                <a href="#" class="contact-link">
+                    <span>📍</span>
+                    <span>Seoul, South Korea</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- 푸터 -->
+    <footer>
+        <p id="footerText">© 2026 Ahyun Park. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
